@@ -1,0 +1,29 @@
+{
+  "sql_injection": {
+    "severity": "high",
+    "patterns": [
+      "'.*or.*1\\s*=\\s*1",
+      "union(.+)select",
+      "--\\s",
+      "drop\\s+table"
+    ]
+  },
+  "xss": {
+    "severity": "high",
+    "patterns": [
+      "<script",
+      "javascript:",
+      "onerror\\s*=",
+      "onload\\s*="
+    ]
+  },
+  "directory_traversal": {
+    "severity": "critical",
+    "patterns": [
+      "\\.\\./",
+      "etc/passwd",
+      "\\.\\.%2f",
+      "win\\.ini"
+    ]
+  }
+}
